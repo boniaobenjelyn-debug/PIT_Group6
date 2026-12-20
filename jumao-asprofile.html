@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harold Rey Jumao-as | IT112 Profile</title>
+    <link rel="stylesheet" href="haroldstyle.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Programming Portfolio</h1>
+        <p>IT 112 – Computer Programming 1</p>
+
+        <nav>
+            <a href="#profile">Profile</a>
+            <a href="#problem">Problem</a>
+            <a href="#code">C Source Code</a>
+            <a href="#output">Program Output</a>
+            <a href="it112.html">Group Website</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="profile" class="profile-section">
+            <h2>Student Profile</h2>
+
+            <img src="juprofile.jpg"
+                 alt="Harold Rey Profile Picture"
+                 class="profile-picture">
+
+            <h3>Harold Rey Jumao-as</h3>
+            <p><strong>Student ID:</strong> [Enter Student ID]</p>
+            <p><strong>Section:</strong> BSIT-1A</p>
+            <p><strong>Program:</strong> Bachelor of Science in Information Technology</p>
+        </section>
+
+        <section id="problem">
+            <h2>Assigned Situation Problem</h2>
+
+            <div class="problem-box">
+                <p>
+                    An online seller records the total order amounts
+                    of 10 customers. Create a program that analyzes
+                    the amounts and counts how many customers placed
+                    orders worth ₱1,000 or above.
+                </p>
+            </div>
+
+            <h3>Program Objectives</h3>
+            <ul>
+                <li>Input the order amounts of 10 customers.</li>
+                <li>Calculate the total and average order amount.</li>
+                <li>Determine the highest and lowest order amounts.</li>
+                <li>Count customers with orders worth ₱1,000 or above.</li>
+            </ul>
+        </section>
+
+        <section id="code">
+            <h2>C Source Code</h2>
+
+            <p>
+                This program uses a one-dimensional array,
+                loops, calculations, and if-else statements.
+            </p>
+
+<pre><code>
+#include &lt;stdio.h&gt;
+
+int main() {
+
+    float orders[10];
+    float total = 0;
+    float average;
+    float highest, lowest;
+    int count = 0;
+
+    printf("ONLINE SELLER ORDER ANALYZER\n");
+
+    for (int i = 0; i &lt; 10; i++) {
+
+        printf("Enter order amount of Customer %d: ", i + 1);
+        scanf("%f", &amp;orders[i]);
+
+        total = total + orders[i];
+
+        if (orders[i] &gt;= 1000) {
+            count++;
+        } else {
+            count = count;
+        }
+    }
+
+    highest = orders[0];
+    lowest = orders[0];
+
+    for (int i = 1; i &lt; 10; i++) {
+
+        if (orders[i] &gt; highest) {
+            highest = orders[i];
+        }
+
+        if (orders[i] &lt; lowest) {
+            lowest = orders[i];
+        }
+    }
+
+    average = total / 10.0;
+
+    printf("\n--- ORDER RESULTS ---\n");
+
+    for (int i = 0; i &lt; 10; i++) {
+        printf("Customer %d: PHP %.2f\n",
+               i + 1, orders[i]);
+    }
+
+    printf("\nTotal Orders: PHP %.2f", total);
+    printf("\nAverage Order: PHP %.2f", average);
+    printf("\nHighest Order: PHP %.2f", highest);
+    printf("\nLowest Order: PHP %.2f", lowest);
+    printf("\nCustomers with orders of PHP 1000 or above: %d\n",
+           count);
+
+    return 0;
+}
+</code></pre>
+        </section>
+
+        <section id="output">
+            <h2>Program Output</h2>
+
+            <p>
+                The screenshot below should show the actual
+                result after running the C program.
+            </p>
+
+            <img src="asoutput.png"
+                 alt="Actual Online Seller Order Analyzer Output"
+                 class="output-picture">
+
+            <p class="note">
+                Replace this image with the actual screenshot
+                of the executed C program.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>IT 112 – Computer Programming 1</p>
+        <p>Individual Profile Website | BSIT-1A</p>
+        <p>Created by Harold Rey Jumao-as</p>
+    </footer>
+
+</body>
+</html>

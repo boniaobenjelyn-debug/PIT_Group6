@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Benjelyn B. Boniao| IT112 Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">IT112<span> Portfolio.</span></h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#problem">Problem</a></li>
+                <li><a href="#code">C Code</a></li>
+                <li><a href="#output">Output</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HOME SECTION -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <p class="welcome">WELCOME TO MY PERSONAL WEBSITE</p>
+
+            <h1>Hello, I'm <span>Benjelyn B. Boniao</span></h1>
+
+            <h3>BSIT Student | IT112 - Computer Programming 1</h3>
+
+            <p>
+                This website showcases my student profile,
+                assigned programming problem, C source code,
+                and program output.
+            </p>
+
+            <a href="#profile" class="btn">Explore My Website</a>
+        </div>
+    </section>
+
+    <!-- PROFILE SECTION -->
+    <section class="section" id="profile">
+
+        <h2 class="section-title">Student Profile</h2>
+
+        <div class="profile-card">
+
+            <div class="profile-image">
+                <img src="benj.jfif" alt="Student Profile Picture">
+            </div>
+
+            <div class="profile-info">
+                <h2>Benjelyn B. Boniao</h2>
+                <p class="course">Bachelor of Science in Information Technology</p>
+
+                <div class="details">
+                    <p><strong>Full Name:</strong> Benjelyn B. Boniao</p>
+                    <p><strong>Student ID:</strong> 202630635</p>
+                    <p><strong>Program:</strong> BSIT</p>
+                    <p><strong>Section:</strong> BSIT-1A</p>
+                    <p><strong>Subject:</strong> IT112 - Computer Programming 1</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROBLEM SECTION -->
+    <section class="section problem-section" id="problem">
+
+        <h2 class="section-title">Assigned Situation Problem</h2>
+
+        <div class="problem-card">
+
+            <span class="tag">Programming Problem</span>
+
+            <h3>Computer Shop Usage Analyzer</h3>
+
+            <p>
+                A computer shop records the hours of computer usage
+                of 10 customers. Create a program that analyzes the
+                hours and counts how many customers used the computer
+                for 3 hours or above.
+            </p>
+
+            <h3>Program Objectives</h3>
+
+            <ul>
+                <li>Store 10 customer usage hours using a one-dimensional array.</li>
+                <li>Input the usage hours using a loop.</li>
+                <li>Calculate the total and average hours.</li>
+                <li>Determine the highest and lowest usage hours.</li>
+                <li>Count customers who used the computer for 3 hours or above.</li>
+                <li>Display all results.</li>
+            </ul>
+
+            <div class="target">
+                <strong>Target:</strong> 3 hours or above
+            </div>
+
+        </div>
+    </section>
+
+    <!-- C SOURCE CODE SECTION -->
+    <section class="section" id="code">
+
+        <h2 class="section-title">C Source Code</h2>
+
+        <p class="section-description">
+            Below is the complete C program for my assigned situation problem.
+        </p>
+
+        <div class="code-card">
+
+            <div class="code-header">
+                <span>C Programming</span>
+                <span>computer_shop.c</span>
+            </div>
+
+            <pre><code>
+#include &lt;stdio.h&gt;
+
+int main() {
+
+    float hours[10];
+    float total = 0, average;
+    float highest, lowest;
+    int count = 0;
+    int i;
+
+    printf("COMPUTER SHOP USAGE ANALYZER\n");
+    printf("----------------------------\n");
+
+    // Input 10 customer usage hours
+    for (i = 0; i &lt; 10; i++) {
+
+        printf("Enter hours for customer %d: ", i + 1);
+        scanf("%f", &amp;hours[i]);
+
+        total = total + hours[i];
+
+        // Count customers with 3 hours or above
+        if (hours[i] &gt;= 3) {
+            count++;
+        }
+    }
+
+    // Initialize highest and lowest
+    highest = hours[0];
+    lowest = hours[0];
+
+    // Determine highest and lowest values
+    for (i = 1; i &lt; 10; i++) {
+
+        if (hours[i] &gt; highest) {
+            highest = hours[i];
+        }
+        else if (hours[i] &lt; lowest) {
+            lowest = hours[i];
+        }
+    }
+
+    average = total / 10;
+
+    // Display results
+    printf("\n----- PROGRAM RESULTS -----\n");
+
+    printf("\nCustomer Usage Hours:\n");
+
+    for (i = 0; i &lt; 10; i++) {
+        printf("Customer %d: %.2f hours\n",
+               i + 1, hours[i]);
+    }
+
+    printf("\nTotal Hours: %.2f\n", total);
+    printf("Average Hours: %.2f\n", average);
+    printf("Highest Hours: %.2f\n", highest);
+    printf("Lowest Hours: %.2f\n", lowest);
+
+    printf("Customers with 3 hours or above: %d\n", count);
+
+    return 0;
+}
+            </code></pre>
+
+        </div>
+
+    </section>
+
+    <!-- OUTPUT SECTION -->
+    <section class="section output-section" id="output">
+
+        <h2 class="section-title">Program Output</h2>
+
+        <p class="section-description">
+            This section shows the actual output of my C program.
+        </p>
+
+        <div class="output-card">
+
+            <div class="output-header">
+                <span>Program Execution Screenshot</span>
+            </div>
+
+            <div class="output-image">
+                <img src="lyn.png" alt="Actual C Program Output Screenshot">
+            </div>
+
+            <p class="output-note">
+    
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>IT112 - Computer Programming 1</h3>
+        <p>Individual Profile Website | BSIT-1A</p>
+        <p>Created by Benjelyn B. Boniao</p>
+        <p class="copyright">
+            © 2026Benjelyn B. Boniao. All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>

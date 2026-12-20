@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Irish Gonzales | IT112 Profile</title>
+    <link rel="stylesheet" href="irishstyle.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Programming Portfolio</h1>
+        <p>IT 112 – Computer Programming 1</p>
+
+        <nav>
+            <a href="#profile">Profile</a>
+            <a href="#problem">Problem</a>
+            <a href="#code">C Source Code</a>
+            <a href="#output">Program Output</a>
+            <a href="it112.html">Group Website</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- STUDENT PROFILE -->
+        <section id="profile" class="profile-section">
+            <h2>Student Profile</h2>
+
+            <img src="rish.jpg"
+                 alt="Student Profile Picture"
+                 class="profile-picture">
+
+            <h3>Irish Gonzales</h3>
+            <p><strong>Student ID:</strong> [Enter your Student ID]</p>
+            <p><strong>Section:</strong> BSIT-1A</p>
+            <p><strong>Program:</strong> Bachelor of Science in Information Technology</p>
+        </section>
+
+        <!-- ASSIGNED PROBLEM -->
+        <section id="problem">
+            <h2>Assigned Situation Problem</h2>
+
+            <div class="problem-box">
+                <p>
+                    A factory records the production quantities for 10 days.
+                    Create a program that analyzes the quantities and counts
+                    how many days produced 100 units or above.
+                </p>
+            </div>
+
+            <h3>Program Objectives</h3>
+            <ul>
+                <li>Input the production quantities for 10 days.</li>
+                <li>Calculate the total and average production.</li>
+                <li>Determine the highest and lowest production.</li>
+                <li>Count the days with production of 100 units or above.</li>
+            </ul>
+        </section>
+
+        <!-- C SOURCE CODE -->
+        <section id="code">
+            <h2>C Source Code</h2>
+
+            <p>This program uses a one-dimensional array, loops,
+               calculations, and if-else statements.</p>
+
+<pre><code>
+#include &lt;stdio.h&gt;
+
+int main() {
+
+    int production[10];
+    int total = 0;
+    int highest, lowest;
+    int count = 0;
+    float average;
+
+    printf("FACTORY PRODUCTION ANALYZER\n");
+
+    for (int i = 0; i &lt; 10; i++) {
+        printf("Enter production for Day %d: ", i + 1);
+        scanf("%d", &amp;production[i]);
+
+        total = total + production[i];
+
+        if (production[i] &gt;= 100) {
+            count++;
+        } else {
+            count = count;
+        }
+    }
+
+    highest = production[0];
+    lowest = production[0];
+
+    for (int i = 1; i &lt; 10; i++) {
+
+        if (production[i] &gt; highest) {
+            highest = production[i];
+        }
+
+        if (production[i] &lt; lowest) {
+            lowest = production[i];
+        }
+    }
+
+    average = total / 10.0;
+
+    printf("\n--- PRODUCTION RESULTS ---\n");
+
+    for (int i = 0; i &lt; 10; i++) {
+        printf("Day %d: %d units\n",
+               i + 1, production[i]);
+    }
+
+    printf("\nTotal Production: %d units", total);
+    printf("\nAverage Production: %.2f units", average);
+    printf("\nHighest Production: %d units", highest);
+    printf("\nLowest Production: %d units", lowest);
+    printf("\nDays with 100 units or above: %d", count);
+
+    return 0;
+}
+</code></pre>
+        </section>
+
+        <!-- PROGRAM OUTPUT -->
+        <section id="output">
+            <h2>Program Output</h2>
+
+            <p>
+                The image below should show the actual output
+                after running the C program.
+            </p>
+
+            <img src="output.png"
+                 alt="Actual C Program Output Screenshot"
+                 class="output-picture">
+
+            <p class="note">
+                Replace this image with your actual screenshot
+                after running your C program.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>IT 112 – Computer Programming 1</p>
+        <p>Individual Profile Website | BSIT-1A</p>
+        <p>Created by Irish Gonzales</p>
+    </footer>
+
+</body>
+</html>

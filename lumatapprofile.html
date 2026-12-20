@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>James Darren Lumatap | IT112 Profile</title>
+    <link rel="stylesheet" href="jamesstyle.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Athlete Running Distance Analyzer</h1>
+        <p>IT 112 – Computer Programming 1</p>
+
+        <nav>
+            <a href="#profile">Profile</a>
+            <a href="#problem">Problem</a>
+            <a href="#code">C Source Code</a>
+            <a href="#output">Program Output</a>
+            <a href="it112.html">Group Website</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="profile" class="profile-section">
+            <h2>Student Profile</h2>
+
+            <img src="james.jpg"
+                 alt="James Darren Profile Picture"
+                 class="profile-picture">
+
+            <h3>James Darren Lumatap</h3>
+            <p><strong>Student ID:</strong> [Enter Student ID]</p>
+            <p><strong>Section:</strong> BSIT-1A</p>
+            <p><strong>Program:</strong> Bachelor of Science in Information Technology</p>
+        </section>
+
+        <section id="problem">
+            <h2>Assigned Situation Problem</h2>
+
+            <div class="problem-box">
+                <p>
+                    A coach records the running distances of 10 athletes.
+                    Create a program that analyzes the distances and counts
+                    how many athletes ran 5 kilometers or above.
+                </p>
+            </div>
+
+            <h3>Program Objectives</h3>
+            <ul>
+                <li>Input the running distances of 10 athletes.</li>
+                <li>Calculate the total and average distance.</li>
+                <li>Determine the highest and lowest distances.</li>
+                <li>Count athletes who ran 5 kilometers or above.</li>
+            </ul>
+        </section>
+
+        <section id="code">
+            <h2>C Source Code</h2>
+
+            <p>
+                This program uses a one-dimensional array,
+                loops, calculations, and if-else statements.
+            </p>
+
+<pre><code>
+#include &lt;stdio.h&gt;
+
+int main() {
+
+    float distance[10];
+    float total = 0;
+    float average;
+    float highest, lowest;
+    int count = 0;
+
+    printf("ATHLETE RUNNING DISTANCE ANALYZER\n");
+
+    for (int i = 0; i &lt; 10; i++) {
+
+        printf("Enter distance of Athlete %d (km): ", i + 1);
+        scanf("%f", &amp;distance[i]);
+
+        total = total + distance[i];
+
+        if (distance[i] &gt;= 5) {
+            count++;
+        } else {
+            count = count;
+        }
+    }
+
+    highest = distance[0];
+    lowest = distance[0];
+
+    for (int i = 1; i &lt; 10; i++) {
+
+        if (distance[i] &gt; highest) {
+            highest = distance[i];
+        }
+
+        if (distance[i] &lt; lowest) {
+            lowest = distance[i];
+        }
+    }
+
+    average = total / 10.0;
+
+    printf("\n--- RUNNING DISTANCE RESULTS ---\n");
+
+    for (int i = 0; i &lt; 10; i++) {
+        printf("Athlete %d: %.2f km\n", i + 1, distance[i]);
+    }
+
+    printf("\nTotal Distance: %.2f km", total);
+    printf("\nAverage Distance: %.2f km", average);
+    printf("\nHighest Distance: %.2f km", highest);
+    printf("\nLowest Distance: %.2f km", lowest);
+    printf("\nAthletes who ran 5 km or above: %d\n", count);
+
+    return 0;
+}
+</code></pre>
+        </section>
+
+        <section id="output">
+            <h2>Program Output</h2>
+
+            <p>
+                The screenshot below should display the actual
+                result after running the C program.
+            </p>
+
+            <img src="darrenoutput.png"
+                 alt="Actual Athlete Running Distance Program Output"
+                 class="output-picture">
+
+            <p class="note">
+                Replace this image with the actual screenshot
+                of the executed C program.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>IT 112 – Computer Programming 1</p>
+        <p>Individual Profile Website | BSIT-1A</p>
+        <p>Created by James Darren Lumatap</p>
+    </footer>
+
+</body>
+</html>
