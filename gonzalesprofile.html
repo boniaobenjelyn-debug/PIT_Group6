@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Individual Programming Output</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+
+        <h3>GROUP 06 · BSIT 1A</h3>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#problem">IT111</a>
+            <a href="#source-code">IT112</a>
+        </div>
+
+    </nav>
+
+
+    <!-- STUDENT PROFILE -->
+    <section class="profile-card" id="home">
+
+        <p class="subtitle">
+            INDIVIDUAL PROGRAMMING OUTPUT
+        </p>
+
+        <img src="irish.jpg"
+             alt="Student Profile"
+             class="profile-picture">
+
+        <h1>Irish Gonzales</h1>
+
+        <p class="course">
+            IT112 · Computer Programming 1 · Group 6
+        </p>
+
+        <span class="section">BSIT 1A</span>
+
+        <div class="student-info">
+
+            <p>
+                <strong>Student ID: 2026307068</strong>
+            </p>
+
+            <p>
+                <strong>Age: 18 years old</strong>
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ASSIGNED SITUATION PROBLEM -->
+    <section class="info-card" id="problem">
+
+        <p class="section-label">01 · PROBLEM</p>
+
+        <h2>Assigned Situation Problem</h2>
+
+        <div class="problem-box">
+
+            <p>
+                A factory records the production quantities for
+                10 days. Create a program that analyzes the
+                quantities and counts how many days produced
+                100 units or above.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- C SOURCE CODE -->
+    <section class="info-card" id="source-code">
+
+        <p class="section-label">02 · SOURCE CODE</p>
+
+        <h2>C Programming Solution</h2>
+
+        <p class="description">
+            The source code is also provided as a separate .c
+            file in this repository.
+        </p>
+
+        <pre><code>#include &lt;stdio.h&gt;
+
+int main() {
+
+    int production[10];
+    int total = 0;
+    float average;
+    int highest, lowest;
+    int i, count = 0;
+
+    printf("FACTORY PRODUCTION RECORD\n");
+
+    // Input production quantities for 10 days
+    for(i = 0; i &lt; 10; i++) {
+
+        printf("Enter production for Day %d: ", i + 1);
+        scanf("%d", &amp;production[i]);
+
+        total = total + production[i];
+
+        // Find highest and lowest production
+        if(i == 0) {
+            highest = production[i];
+            lowest = production[i];
+        } else {
+
+            if(production[i] &gt; highest) {
+                highest = production[i];
+            }
+
+            if(production[i] &lt; lowest) {
+                lowest = production[i];
+            }
+        }
+
+        // Count days with 100 units or above
+        if(production[i] &gt;= 100) {
+            count++;
+        } else {
+            count = count;
+        }
+    }
+
+    average = total / 10.0;
+
+    // Display production results
+    printf("\nPRODUCTION RESULTS\n");
+
+    for(i = 0; i &lt; 10; i++) {
+        printf("Day %d: %d units\n",
+               i + 1, production[i]);
+    }
+
+    printf("\nTotal Production: %d units\n", total);
+    printf("Average Production: %.2f units\n", average);
+    printf("Highest Production: %d units\n", highest);
+    printf("Lowest Production: %d units\n", lowest);
+
+    printf("Days with 100 units or above: %d\n", count);
+
+    return 0;
+}</code></pre>
+
+    </section>
+
+
+    <!-- PROGRAM OUTPUT -->
+    <section class="info-card" id="output">
+
+        <p class="section-label">03 · PROGRAM OUTPUT</p>
+
+        <h2>Sample Program Output</h2>
+
+        <div class="output-box">
+
+            <p>FACTORY PRODUCTION RECORD</p>
+
+            <br>
+
+            <p>Input Values:</p>
+
+            <p>80 100 120 90 150 110 70 130 100 60</p>
+
+            <br>
+
+            <p>Total Production: 1010 units</p>
+            <p>Average: 101.00 units</p>
+            <p>Highest: 150 units</p>
+            <p>Lowest: 60 units</p>
+
+            <p>Days with 100 units or above: 6</p>
+
+        </div>
+
+        <h2 class="screenshot-title">
+            Actual Program Screenshot
+        </h2>
+
+        <p class="description">
+            Screenshot of the actual C program execution in VS Code.
+        </p>
+
+        <img src="peri.png"
+             alt="Actual Factory Production Program Output"
+             class="output-image">
+
+
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>© 2026 | Individual Programming Output</p>
+
+        <a href="group-website.html">
+            Back to Group Website
+        </a>
+
+    </footer>
+
+</body>
+</html>

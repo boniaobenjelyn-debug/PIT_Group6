@@ -1,0 +1,247 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fce8ef;
+    font-family: Arial, sans-serif;
+    color: #725966;
+    padding: 10px;
+}
+
+/* NAVIGATION BAR */
+.navbar {
+    max-width: 1050px;
+    margin: 0 auto 25px;
+    padding: 15px 18px;
+    background-color: #fffafd;
+    border: 1px solid #f0dce5;
+    border-radius: 15px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h3 {
+    font-size: 15px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 10px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ad718b;
+    background-color: #fff3f7;
+    border: 1px solid #eedbe4;
+    padding: 12px 17px;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+/* STUDENT PROFILE */
+.profile-card {
+    max-width: 1050px;
+    margin: 0 auto 35px;
+    background-color: #fffafd;
+    border: 1px solid #f0dce5;
+    border-radius: 25px;
+    padding: 55px 30px;
+    text-align: center;
+}
+
+.subtitle {
+    color: #ad718b;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.profile-picture {
+    width: 145px;
+    height: 145px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #f5c6d8;
+    margin-bottom: 20px;
+}
+
+.profile-card h1 {
+    color: #a46582;
+    font-size: 43px;
+    margin-bottom: 18px;
+}
+
+.course {
+    color: #897781;
+    margin-bottom: 25px;
+}
+
+.section {
+    display: inline-block;
+    background-color: #fff0f5;
+    color: #ad718b;
+    border: 1px solid #f0dce5;
+    border-radius: 20px;
+    padding: 7px 15px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.student-info {
+    margin-top: 20px;
+    line-height: 2.5;
+}
+
+/* CONTENT CARDS */
+.info-card {
+    max-width: 1050px;
+    margin: 0 auto 30px;
+    padding: 28px 24px;
+    background-color: #fffafd;
+    border: 1px solid #f0dce5;
+    border-radius: 22px;
+}
+
+.section-label {
+    color: #ad718b;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.info-card h2 {
+    color: #a46582;
+    font-size: 24px;
+    margin-bottom: 22px;
+}
+
+.description {
+    color: #897781;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* PROBLEM BOX */
+.problem-box {
+    background-color: #fff3f7;
+    border-left: 4px solid #e5a4bd;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.problem-box p {
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* C SOURCE CODE */
+pre {
+    background-color: #fff3f7;
+    border: 1px solid #f0dce5;
+    border-radius: 13px;
+    padding: 20px;
+    overflow-x: auto;
+    white-space: pre;
+    text-align: left;
+    line-height: 1.8;
+    font-size: 13px;
+    color: #51434b;
+}
+
+code {
+    font-family: Consolas, monospace;
+}
+
+/* SAMPLE OUTPUT */
+.output-box {
+    background-color: #fff8fa;
+    border: 1px solid #f0dce5;
+    border-radius: 13px;
+    padding: 20px;
+    font-family: Consolas, monospace;
+    font-size: 13px;
+    line-height: 1.9;
+    color: #51434b;
+    overflow-x: auto;
+}
+
+/* ACTUAL SCREENSHOT */
+.screenshot-title {
+    margin-top: 30px;
+}
+
+.output-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 13px;
+    border: 1px solid #f0dce5;
+}
+
+.note {
+    color: #ad718b;
+    font-size: 13px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* FOOTER */
+footer {
+    max-width: 1050px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+    line-height: 2;
+}
+
+footer a {
+    color: #ad718b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .profile-card {
+        padding: 35px 15px;
+    }
+
+    .profile-card h1 {
+        font-size: 30px;
+    }
+
+    .info-card {
+        padding: 22px 15px;
+    }
+
+    .info-card h2 {
+        font-size: 21px;
+    }
+
+    .nav-links a {
+        padding: 10px;
+    }
+
+    pre {
+        font-size: 12px;
+        padding: 15px;
+    }
+}
