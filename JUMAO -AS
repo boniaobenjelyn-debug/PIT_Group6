@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Profile</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>  
+    
+        <h1>My Personal Profile</h1>
+        <img src="c:\Users\ACER\PIT_Group6\957151972_2100804013970269_6460029614050802131_n.jpg" width="300" height="300" alt="Profile Picture" class="profile-picture">
+        <h2>My Personal Information</h2>
+        <ul>
+            <li><strong>Name:</strong> Harold Rey B. Jumao-as</li>
+            <li><strong>Age:</strong> 18</li>
+            <li><strong>Birthday:</strong> August 24, 2008</li>
+            <li><strong>Address:</strong> P-5 Sibugon, lopez jaena </li>
+            <li><strong>Email:</strong> haroldreyjumaoas@example.com</li>
+        </ul>
+    </body>
+</html>
