@@ -4,176 +4,98 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Benjelyn B. Boniao| IT112 Profile</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Benjelyn Boniao | IT112</title>
+    <link rel="stylesheet" href="boniao.css">
 </head>
-
 <body>
 
-    <!-- NAVIGATION -->
-    <header>
+    <div class="container">
+
         <nav class="navbar">
-            <h2 class="logo">IT112<span> Portfolio.</span></h2>
+            <h3>GROUP 06 · BSIT 1A</h3>
 
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#profile">Profile</a></li>
-                <li><a href="#problem">Problem</a></li>
-                <li><a href="#code">C Code</a></li>
-                <li><a href="#output">Output</a></li>
-            </ul>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#problem">Problem</a>
+                <a href="#code">Source Code</a>
+                <a href="#output">Output</a>
+            </div>
         </nav>
-    </header>
 
-    <!-- HOME SECTION -->
-    <section class="home" id="home">
-        <div class="home-content">
-            <p class="welcome">WELCOME TO MY PERSONAL WEBSITE</p>
+        <section class="profile" id="home">
+            <p class="subtitle">INDIVIDUAL PROGRAMMING OUTPUT</p>
 
-            <h1>Hello, I'm <span>Benjelyn B. Boniao</span></h1>
+            <img src="benj.jfif" class="profile-img"
+                 alt="My Profile Picture">
 
-            <h3>BSIT Student | IT112 - Computer Programming 1</h3>
+            <h1>Benjelyn Boniao</h1>
 
-            <p>
-                This website showcases my student profile,
-                assigned programming problem, C source code,
-                and program output.
+            <p class="course">
+                IT112 · Computer Programming 1 · Group 6
             </p>
 
-            <a href="#profile" class="btn">Explore My Website</a>
-        </div>
-    </section>
+            <span class="badge">BSIT 1A</span>
 
-    <!-- PROFILE SECTION -->
-    <section class="section" id="profile">
+            <p><strong>Student ID: 2026306635</strong> </p>
+             <p><strong>Age: 18 years old</strong> </p>
+            <p><strong>Section:</strong> BSIT 1A</p>
+        </section>
 
-        <h2 class="section-title">Student Profile</h2>
-
-        <div class="profile-card">
-
-            <div class="profile-image">
-                <img src="benj.jfif" alt="Student Profile Picture">
-            </div>
-
-            <div class="profile-info">
-                <h2>Benjelyn B. Boniao</h2>
-                <p class="course">Bachelor of Science in Information Technology</p>
-
-                <div class="details">
-                    <p><strong>Full Name:</strong> Benjelyn B. Boniao</p>
-                    <p><strong>Student ID:</strong> 202630635</p>
-                    <p><strong>Program:</strong> BSIT</p>
-                    <p><strong>Section:</strong> BSIT-1A</p>
-                    <p><strong>Subject:</strong> IT112 - Computer Programming 1</p>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- PROBLEM SECTION -->
-    <section class="section problem-section" id="problem">
-
-        <h2 class="section-title">Assigned Situation Problem</h2>
-
-        <div class="problem-card">
-
-            <span class="tag">Programming Problem</span>
-
-            <h3>Computer Shop Usage Analyzer</h3>
-
+        <section class="content" id="problem">
+            <h2>Assigned Situation Problem</h2>
             <p>
                 A computer shop records the hours of computer usage
                 of 10 customers. Create a program that analyzes the
                 hours and counts how many customers used the computer
                 for 3 hours or above.
             </p>
+        </section>
 
-            <h3>Program Objectives</h3>
+        <section class="content" id="code">
+            <h2>C Source Code</h2>
+            <p>Complete C program:</p>
 
-            <ul>
-                <li>Store 10 customer usage hours using a one-dimensional array.</li>
-                <li>Input the usage hours using a loop.</li>
-                <li>Calculate the total and average hours.</li>
-                <li>Determine the highest and lowest usage hours.</li>
-                <li>Count customers who used the computer for 3 hours or above.</li>
-                <li>Display all results.</li>
-            </ul>
-
-            <div class="target">
-                <strong>Target:</strong> 3 hours or above
-            </div>
-
-        </div>
-    </section>
-
-    <!-- C SOURCE CODE SECTION -->
-    <section class="section" id="code">
-
-        <h2 class="section-title">C Source Code</h2>
-
-        <p class="section-description">
-            Below is the complete C program for my assigned situation problem.
-        </p>
-
-        <div class="code-card">
-
-            <div class="code-header">
-                <span>C Programming</span>
-                <span>computer_shop.c</span>
-            </div>
-
-            <pre><code>
-#include &lt;stdio.h&gt;
+            <pre><code>#include &lt;stdio.h&gt;
 
 int main() {
-
     float hours[10];
     float total = 0, average;
     float highest, lowest;
-    int count = 0;
-    int i;
+    int i, count = 0;
 
-    printf("COMPUTER SHOP USAGE ANALYZER\n");
-    printf("----------------------------\n");
+    printf("COMPUTER SHOP USAGE RECORD\n");
 
-    // Input 10 customer usage hours
-    for (i = 0; i &lt; 10; i++) {
-
-        printf("Enter hours for customer %d: ", i + 1);
+    for(i = 0; i &lt; 10; i++) {
+        printf("Enter hours for Customer %d: ", i + 1);
         scanf("%f", &amp;hours[i]);
 
         total = total + hours[i];
 
-        // Count customers with 3 hours or above
-        if (hours[i] &gt;= 3) {
-            count++;
-        }
-    }
-
-    // Initialize highest and lowest
-    highest = hours[0];
-    lowest = hours[0];
-
-    // Determine highest and lowest values
-    for (i = 1; i &lt; 10; i++) {
-
-        if (hours[i] &gt; highest) {
+        if(i == 0) {
             highest = hours[i];
-        }
-        else if (hours[i] &lt; lowest) {
             lowest = hours[i];
+        } else {
+            if(hours[i] &gt; highest) {
+                highest = hours[i];
+            }
+
+            if(hours[i] &lt; lowest) {
+                lowest = hours[i];
+            }
+        }
+
+        if(hours[i] &gt;= 3) {
+            count++;
+        } else {
+            count = count;
         }
     }
 
     average = total / 10;
 
-    // Display results
-    printf("\n----- PROGRAM RESULTS -----\n");
+    printf("\nCUSTOMER USAGE RESULTS\n");
 
-    printf("\nCustomer Usage Hours:\n");
-
-    for (i = 0; i &lt; 10; i++) {
+    for(i = 0; i &lt; 10; i++) {
         printf("Customer %d: %.2f hours\n",
                i + 1, hours[i]);
     }
@@ -182,53 +104,31 @@ int main() {
     printf("Average Hours: %.2f\n", average);
     printf("Highest Hours: %.2f\n", highest);
     printf("Lowest Hours: %.2f\n", lowest);
-
-    printf("Customers with 3 hours or above: %d\n", count);
+    printf("Customers who used 3 hours or above: %d\n", count);
 
     return 0;
-}
-            </code></pre>
+}</code></pre>
+        </section>
 
-        </div>
+        <section class="content" id="output">
+            <h2>Program Output</h2>
+            <pre class="result">Total Hours: 32.50
+Average Hours: 3.25
+Highest Hours: 6.00
+Lowest Hours: 1.00
+Customers who used 3 hours or above: 6</pre>
 
-    </section>
+            <h2>Actual Program Output Screenshot</h2>
+            <img src="lyn.png" class="output-img"
+                 alt="Actual C Program Output">
+        </section>
 
-    <!-- OUTPUT SECTION -->
-    <section class="section output-section" id="output">
+        <footer>
+            <p>© 2026 | Individual Programming Output</p>
+            <a href="group-website.html">Back to Group Website</a>
+        </footer>
 
-        <h2 class="section-title">Program Output</h2>
-
-        <p class="section-description">
-            This section shows the actual output of my C program.
-        </p>
-
-        <div class="output-card">
-
-            <div class="output-header">
-                <span>Program Execution Screenshot</span>
-            </div>
-
-            <div class="output-image">
-                <img src="lyn.png" alt="Actual C Program Output Screenshot">
-            </div>
-
-            <p class="output-note">
-    
-            </p>
-
-        </div>
-
-    </section>
-
-    <!-- FOOTER -->
-    <footer>
-        <h3>IT112 - Computer Programming 1</h3>
-        <p>Individual Profile Website | BSIT-1A</p>
-        <p>Created by Benjelyn B. Boniao</p>
-        <p class="copyright">
-            © 2026Benjelyn B. Boniao. All Rights Reserved.
-        </p>
-    </footer>
+    </div>
 
 </body>
 </html>

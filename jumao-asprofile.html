@@ -4,155 +4,188 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Harold Rey Jumao-as | IT112 Profile</title>
-    <link rel="stylesheet" href="haroldstyle.css">
+    <title>Individual Programming Output</title>
+    <link rel="stylesheet" href="jumao-as.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>My Programming Portfolio</h1>
-        <p>IT 112 – Computer Programming 1</p>
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+        <h3>GROUP 06 · BSIT 1A</h3>
 
-        <nav>
-            <a href="#profile">Profile</a>
-            <a href="#problem">Problem</a>
-            <a href="#code">C Source Code</a>
-            <a href="#output">Program Output</a>
-            <a href="it112.html">Group Website</a>
-        </nav>
-    </header>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#problem">IT111</a>
+            <a href="#source-code">IT112</a>
+        </div>
+    </nav>
 
-    <main>
+    <!-- STUDENT PROFILE -->
+    <section class="profile-card" id="home">
 
-        <section id="profile" class="profile-section">
-            <h2>Student Profile</h2>
+        <p class="subtitle">INDIVIDUAL PROGRAMMING OUTPUT</p>
 
-            <img src="juprofile.jpg"
-                 alt="Harold Rey Profile Picture"
-                 class="profile-picture">
+        <img src="juprofile.jpg"
+             alt="Student Profile"
+             class="profile-picture">
 
-            <h3>Harold Rey Jumao-as</h3>
-            <p><strong>Student ID:</strong> [Enter Student ID]</p>
-            <p><strong>Section:</strong> BSIT-1A</p>
-            <p><strong>Program:</strong> Bachelor of Science in Information Technology</p>
-        </section>
+        <h1>Harold Rey Jumao-as</h1>
 
-        <section id="problem">
-            <h2>Assigned Situation Problem</h2>
+        <p class="course">
+            IT112 · Computer Programming 1 · Group 6
+        </p>
 
-            <div class="problem-box">
-                <p>
-                    An online seller records the total order amounts
-                    of 10 customers. Create a program that analyzes
-                    the amounts and counts how many customers placed
-                    orders worth ₱1,000 or above.
-                </p>
-            </div>
+        <span class="section">BSIT 1A</span>
 
-            <h3>Program Objectives</h3>
-            <ul>
-                <li>Input the order amounts of 10 customers.</li>
-                <li>Calculate the total and average order amount.</li>
-                <li>Determine the highest and lowest order amounts.</li>
-                <li>Count customers with orders worth ₱1,000 or above.</li>
-            </ul>
-        </section>
+        <div class="student-info">
+            <p><strong>Student ID: 2026306693</strong> </p>
+            <p><strong>Age: 18 years old</strong> </p>
+        </div>
 
-        <section id="code">
-            <h2>C Source Code</h2>
+    </section>
 
+    <!-- ASSIGNED SITUATION PROBLEM -->
+    <section class="info-card" id="problem">
+
+        <p class="section-label">01 · PROBLEM</p>
+
+        <h2>Assigned Situation Problem</h2>
+
+        <div class="problem-box">
             <p>
-                This program uses a one-dimensional array,
-                loops, calculations, and if-else statements.
+                A factory records the production quantities for
+                10 days. Create a program that analyzes the
+                quantities and counts how many days produced
+                100 units or above.
             </p>
+        </div>
 
-<pre><code>
-#include &lt;stdio.h&gt;
+    </section>
+
+    <!-- C SOURCE CODE -->
+    <section class="info-card" id="source-code">
+
+        <p class="section-label">02 · SOURCE CODE</p>
+
+        <h2>C Programming Solution</h2>
+
+        <p class="description">
+            The source code is also provided as a separate .c
+            file in this repository.
+        </p>
+
+        <pre><code>#include &lt;stdio.h&gt;
 
 int main() {
 
-    float orders[10];
-    float total = 0;
+    int production[10];
+    int total = 0;
     float average;
-    float highest, lowest;
-    int count = 0;
+    int highest, lowest;
+    int i, count = 0;
 
-    printf("ONLINE SELLER ORDER ANALYZER\n");
+    printf("FACTORY PRODUCTION RECORD\n");
 
-    for (int i = 0; i &lt; 10; i++) {
+    for(i = 0; i &lt; 10; i++) {
 
-        printf("Enter order amount of Customer %d: ", i + 1);
-        scanf("%f", &amp;orders[i]);
+        printf("Enter production for Day %d: ", i + 1);
+        scanf("%d", &amp;production[i]);
 
-        total = total + orders[i];
+        total = total + production[i];
 
-        if (orders[i] &gt;= 1000) {
+        if(i == 0) {
+            highest = production[i];
+            lowest = production[i];
+        } else {
+
+            if(production[i] &gt; highest) {
+                highest = production[i];
+            }
+
+            if(production[i] &lt; lowest) {
+                lowest = production[i];
+            }
+        }
+
+        if(production[i] &gt;= 100) {
             count++;
         } else {
             count = count;
         }
     }
 
-    highest = orders[0];
-    lowest = orders[0];
-
-    for (int i = 1; i &lt; 10; i++) {
-
-        if (orders[i] &gt; highest) {
-            highest = orders[i];
-        }
-
-        if (orders[i] &lt; lowest) {
-            lowest = orders[i];
-        }
-    }
-
     average = total / 10.0;
 
-    printf("\n--- ORDER RESULTS ---\n");
+    printf("\nPRODUCTION RESULTS\n");
 
-    for (int i = 0; i &lt; 10; i++) {
-        printf("Customer %d: PHP %.2f\n",
-               i + 1, orders[i]);
+    for(i = 0; i &lt; 10; i++) {
+        printf("Day %d: %d units\n",
+               i + 1, production[i]);
     }
 
-    printf("\nTotal Orders: PHP %.2f", total);
-    printf("\nAverage Order: PHP %.2f", average);
-    printf("\nHighest Order: PHP %.2f", highest);
-    printf("\nLowest Order: PHP %.2f", lowest);
-    printf("\nCustomers with orders of PHP 1000 or above: %d\n",
-           count);
+    printf("\nTotal Production: %d units\n", total);
+    printf("Average Production: %.2f units\n", average);
+    printf("Highest Production: %d units\n", highest);
+    printf("Lowest Production: %d units\n", lowest);
+
+    printf("Days with 100 units or above: %d\n", count);
 
     return 0;
-}
-</code></pre>
-        </section>
+}</code></pre>
 
-        <section id="output">
-            <h2>Program Output</h2>
+    </section>
 
-            <p>
-                The screenshot below should show the actual
-                result after running the C program.
-            </p>
+    <!-- PROGRAM OUTPUT -->
+    <section class="info-card" id="output">
 
-            <img src="asoutput.png"
-                 alt="Actual Online Seller Order Analyzer Output"
-                 class="output-picture">
+        <p class="section-label">03 · PROGRAM OUTPUT</p>
 
-            <p class="note">
-                Replace this image with the actual screenshot
-                of the executed C program.
-            </p>
-        </section>
+        <h2>Sample Program Output</h2>
 
-    </main>
+        <div class="output-box">
 
+            <p>FACTORY PRODUCTION RECORD</p>
+
+            <br>
+
+            <p>Input Values:</p>
+            <p>80 100 120 90 150 110 70 130 100 60</p>
+
+            <br>
+
+            <p>Total Production: 1010 units</p>
+            <p>Average: 101.00 units</p>
+            <p>Highest: 150 units</p>
+            <p>Lowest: 60 units</p>
+            <p>Days with 100 units or above: 6</p>
+
+        </div>
+
+        <h2 class="screenshot-title">
+            Actual Program Screenshot
+        </h2>
+
+        <p class="description">
+            Screenshot of the actual C program execution in VS Code.
+        </p>
+
+        <img src="asoutput.png"
+             alt="Factory Production Program Screenshot"
+             class="output-image">
+
+       
+    </section>
+
+    <!-- FOOTER -->
     <footer>
-        <p>IT 112 – Computer Programming 1</p>
-        <p>Individual Profile Website | BSIT-1A</p>
-        <p>Created by Harold Rey Jumao-as</p>
+
+        <p>© 2026 | Individual Programming Output</p>
+
+        <a href="group-website.html">
+            Back to Group Website
+        </a>
+
     </footer>
 
 </body>

@@ -1,0 +1,248 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #eaf6ff;
+    font-family: Arial, sans-serif;
+    color: #536b7d;
+    padding: 10px;
+}
+
+/* NAVIGATION BAR */
+.navbar {
+    max-width: 1050px;
+    margin: 0 auto 25px;
+    padding: 15px 18px;
+    background-color: #ffffff;
+    border: 1px solid #d6e9f7;
+    border-radius: 15px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h3 {
+    font-size: 15px;
+    color: #526c80;
+}
+
+.nav-links {
+    display: flex;
+    gap: 10px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #477fa8;
+    background-color: #f0f8ff;
+    border: 1px solid #d6e9f7;
+    padding: 12px 17px;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+/* STUDENT PROFILE */
+.profile-card {
+    max-width: 1050px;
+    margin: 0 auto 35px;
+    background-color: #ffffff;
+    border: 1px solid #d6e9f7;
+    border-radius: 25px;
+    padding: 55px 30px;
+    text-align: center;
+}
+
+.subtitle {
+    color: #6699bd;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.profile-picture {
+    width: 145px;
+    height: 145px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #c8e5fa;
+    margin-bottom: 20px;
+}
+
+.profile-card h1 {
+    color: #5788ad;
+    font-size: 43px;
+    margin-bottom: 18px;
+}
+
+.course {
+    color: #788d9e;
+    margin-bottom: 25px;
+}
+
+.section {
+    display: inline-block;
+    background-color: #eaf5ff;
+    color: #5688ad;
+    border: 1px solid #d6e9f7;
+    border-radius: 20px;
+    padding: 7px 15px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.student-info {
+    margin-top: 20px;
+    line-height: 2.5;
+}
+
+/* CONTENT CARDS */
+.info-card {
+    max-width: 1050px;
+    margin: 0 auto 30px;
+    padding: 28px 24px;
+    background-color: #ffffff;
+    border: 1px solid #d6e9f7;
+    border-radius: 22px;
+}
+
+.section-label {
+    color: #6699bd;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.info-card h2 {
+    color: #5788ad;
+    font-size: 24px;
+    margin-bottom: 22px;
+}
+
+.description {
+    color: #788d9e;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* PROBLEM BOX */
+.problem-box {
+    background-color: #f1f8fe;
+    border-left: 4px solid #8dbce0;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.problem-box p {
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* SOURCE CODE */
+pre {
+    background-color: #f1f8fe;
+    border: 1px solid #d6e9f7;
+    border-radius: 13px;
+    padding: 20px;
+    overflow-x: auto;
+    white-space: pre;
+    text-align: left;
+    line-height: 1.8;
+    font-size: 13px;
+    color: #40576a;
+}
+
+code {
+    font-family: Consolas, monospace;
+}
+
+/* PROGRAM OUTPUT */
+.output-box {
+    background-color: #f5faff;
+    border: 1px solid #d6e9f7;
+    border-radius: 13px;
+    padding: 20px;
+    font-family: Consolas, monospace;
+    font-size: 13px;
+    line-height: 1.9;
+    color: #40576a;
+    overflow-x: auto;
+}
+
+.screenshot-title {
+    margin-top: 30px;
+}
+
+/* ACTUAL SCREENSHOT */
+.output-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 13px;
+    border: 1px solid #d6e9f7;
+}
+
+.note {
+    color: #6699bd;
+    font-size: 13px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* FOOTER */
+footer {
+    max-width: 1050px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+    line-height: 2;
+}
+
+footer a {
+    color: #477fa8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .profile-card {
+        padding: 35px 15px;
+    }
+
+    .profile-card h1 {
+        font-size: 30px;
+    }
+
+    .info-card {
+        padding: 22px 15px;
+    }
+
+    .info-card h2 {
+        font-size: 21px;
+    }
+
+    .nav-links a {
+        padding: 10px;
+    }
+
+    pre {
+        font-size: 12px;
+        padding: 15px;
+    }
+}
